@@ -1,0 +1,111 @@
+version: "1.0"
+
+contexts:
+  shared_types:
+    paths: ["*shared_types*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/types.ts"
+
+  env_config:
+    paths: ["*env_config*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/env.ts"
+
+  menu_client:
+    paths: ["*menu_client*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/menuClient.ts"
+
+  order_validator:
+    paths: ["*order_validator*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/orderValidator.ts"
+
+  ai_client:
+    paths: ["*ai_client*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/aiClient.ts"
+
+  conversation_engine:
+    paths: ["*conversation_engine*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/conversationEngine.ts"
+
+  order_submission_client:
+    paths: ["*order_submission_client*"]
+    defaults:
+      outputs:
+        code:
+          path: "lib/orderSubmissionClient.ts"
+
+  api_menu_route:
+    paths: ["*api_menu_route*"]
+    defaults:
+      outputs:
+        code:
+          path: "app/api/menu/route.ts"
+
+  api_conversation_route:
+    paths: ["*api_conversation_route*"]
+    defaults:
+      outputs:
+        code:
+          path: "app/api/conversation/route.ts"
+
+  api_order_route:
+    paths: ["*api_order_route*"]
+    defaults:
+      outputs:
+        code:
+          path: "app/api/order/route.ts"
+
+  root_layout:
+    paths: ["*root_layout*"]
+    defaults:
+      outputs:
+        code:
+          path: "app/layout.tsx"
+
+  home_page:
+    paths: ["*home_page*"]
+    defaults:
+      outputs:
+        code:
+          path: "app/page.tsx"
+
+  voice_controls_component:
+    paths: ["*voice_controls_component*"]
+    defaults:
+      outputs:
+        code:
+          path: "components/VoiceControls.tsx"
+
+  transcript_panel_component:
+    paths: ["*transcript_panel_component*"]
+    defaults:
+      outputs:
+        code:
+          path: "components/TranscriptPanel.tsx"
+
+  order_summary_component:
+    paths: ["*order_summary_component*"]
+    defaults:
+      outputs:
+        code:
+          path: "components/OrderSummary.tsx"
+
+  default:
+    defaults:
+      prompts_dir: "prompts/"
